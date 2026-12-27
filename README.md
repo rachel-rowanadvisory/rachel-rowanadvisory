@@ -1,8 +1,8 @@
 <img src="readme/line-4.svg" width="100%" alt="Now we make it.">
 
-<img src="readme/takeaways.svg" width="100%" alt="Takeaways">
+<a href="https://github.com/rachel-rowanadvisory/takeaways"><img src="readme/takeaways.svg" width="100%" alt="Takeaways"></a>
 
-**takeaways**
+**[takeaways](https://github.com/rachel-rowanadvisory/takeaways)**
 
 <p>
 <img src="readme/cut-it-down.svg" width="32%" alt="Cut it down">
