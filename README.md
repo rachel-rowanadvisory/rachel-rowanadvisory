@@ -1,20 +1,67 @@
-<img src="readme/line-4.svg" width="100%" alt="Now we make it. Six interactive works by Rachel McBride at Rowan Studio.">
+## Hi, I’m Rachel.
+
+I’ve put six things I’ve made on GitHub. Can I show you my earring first?
+
+<details><summary>It’s the full stop.</summary>
+<br>
+<img src="readme/line-4.svg" width="100%" alt="Now we make it. The orange full stop is the earring in my picture.">
+</details>
+
+I run Rowan Advisory and Studio and I teach at the University of Otago. I make things with AI. We have a particularly long-running conversation about how many words are necessary.
+
+In December I decided to do a year in review. I went looking for all the things I’d asked it to take away.
 
 <a href="https://rowanadvisory.co.nz/read/takeaways/"><img src="readme/takeaways.svg" width="100%" alt="Open Takeaways. A calendar of 81 edits Rachel asked for in 2026, with her words below."></a>
 
-**[takeaways](https://github.com/rachel-rowanadvisory/takeaways)**
+81 times. And 16 of those were about the explainer words.
 
-<p>
-<a href="https://rachel-rowanadvisory.github.io/cut-it-down/"><img src="readme/cut-it-down.svg" width="32%" alt="Open Cut it down. A paragraph shrinks to four words in growing type."></a>
-<a href="https://rachel-rowanadvisory.github.io/shop-window/"><img src="readme/shop-window.svg" width="32%" alt="Open Shop Window. A lit shopfront displays a single piece of interactive typography."></a>
-<a href="https://rachel-rowanadvisory.github.io/your-edition/"><img src="readme/your-edition.svg" width="32%" alt="Open Your Edition. Coloured magazine pieces move into the reader’s own collection."></a>
-</p>
+<details><summary>30 November was a good day.</summary>
+<br>
 
-**[cut-it-down](https://github.com/rachel-rowanadvisory/cut-it-down)** · **[shop-window](https://github.com/rachel-rowanadvisory/shop-window)** · **[your-edition](https://github.com/rachel-rowanadvisory/your-edition)**
+“And remove the subhead.”
 
-<p>
-<a href="https://rowanadvisory.co.nz/stance/"><img src="readme/my-stance.svg" width="49%" alt="Open My Stance. A stack of dated positions on AI, with earlier versions underneath."></a>
-<a href="https://rachel-rowanadvisory.github.io/field-of-marks/"><img src="readme/field-of-marks.svg" width="49%" alt="Open Field of Marks. Twenty shapes in Karamea change order as the road closure continues."></a>
-</p>
+“I think we need to remove all the explainer words from it and just make it more of a film.”
 
-**[my-stance](https://github.com/rachel-rowanadvisory/my-stance)** · **[field-of-marks](https://github.com/rachel-rowanadvisory/field-of-marks)**
+“Maybe delete the text.”
+
+“Remove the last slide.”
+
+</details>
+
+Anyway, that’s my other contribution graph.
+
+[Get my code](https://github.com/rachel-rowanadvisory/takeaways). I’d love to see what you spent the year taking out.
+
+---
+
+## My stance.
+
+Before you touch AI, decide what you think about it. First thing anyone needs to do.
+
+I wrote mine down in May.
+
+*“AI can’t do your position for you.”*
+
+<a href="https://rowanadvisory.co.nz/stance/"><img src="readme/my-stance.svg" width="100%" alt="Open My Stance. A stack of dated positions on AI, with earlier versions underneath."></a>
+
+Then I changed my mind. Twice.
+
+<details><summary>What I said in June.</summary>
+<br>
+
+“Intelligence at the core, built around people.”
+
+By October that wasn’t true any more.
+
+</details>
+
+<details><summary>What I say now.</summary>
+<br>
+
+“We were meant to use the tech. Now we make it.”
+
+</details>
+
+I didn’t delete the old ones. They stay on show under the new one, with their dates.
+
+[Get my code](https://github.com/rachel-rowanadvisory/my-stance). Write yours down. Leave it up when you change it.
