@@ -30,7 +30,7 @@ In December I decided to do a year in review. I went looking for all the things 
 
 Anyway, that’s my other contribution graph.
 
-[Get my code](https://github.com/rachel-rowanadvisory/takeaways). I’d love to see what you spent the year taking out.
+[Make your own graph](https://rachel-rowanadvisory.github.io/takeaways/) · [Get my code](https://github.com/rachel-rowanadvisory/takeaways). I’d love to see what you spent the year taking out.
 
 ---
 
